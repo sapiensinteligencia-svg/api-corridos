@@ -47,7 +47,7 @@ app.post("/generar-corrido", async (req, res) => {
         },
         {
           role: "user",
-          content: Crea un corrido basado en esta historia:\n${historia.trim()},
+          content: `Crea un corrido basado en esta historia:\n${historia.trim()}` 
         },
       ],
       temperature: 0.9,
